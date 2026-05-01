@@ -1,0 +1,13 @@
+{
+  "itemGroup.zayzrpg": "Example Mod Tab",
+  "block.zayzrpg.example_block": "Example Block",
+  "item.zayzrpg.example_item": "Example Item",
+
+  "zayzrpg.configuration.title": "ZayzRPG Configs",
+  "zayzrpg.configuration.section.zayzrpg.common.toml": "ZayzRPG Configs",
+  "zayzrpg.configuration.section.zayzrpg.common.toml.title": "ZayzRPG Configs",
+  "zayzrpg.configuration.items": "Item List",
+  "zayzrpg.configuration.logDirtBlock": "Log Dirt Block",
+  "zayzrpg.configuration.magicNumberIntroduction": "Magic Number Text",
+  "zayzrpg.configuration.magicNumber": "Magic Number"
+}
